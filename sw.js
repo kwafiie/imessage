@@ -1,4 +1,4 @@
-/* iMessage service worker (v1.4.0).
+/* iMessage service worker (v1.5.0).
    Cache rules — written to stop the two bugs that kept biting this app:
    1. The old worker cached EVERY GET response, including cross-origin
       API calls (Firebase, link previews) and error pages, so stale or
@@ -10,7 +10,7 @@
    Navigations (index.html) are network-first so a re-upload reaches
    users right away, with the cache only as an offline fallback.
    No ads, no tracking, nothing is uploaded. */
-const CACHE = 'imessage-v7';
+const CACHE = 'imessage-v8';
 const APP_SHELL = [
   './',
   'index.html',
